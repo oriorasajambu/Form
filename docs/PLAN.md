@@ -2,7 +2,7 @@
 
 Website untuk mengumpulkan kebutuhan klien desain sebelum meeting. Klien mengisi lewat link pribadi, lalu jawabannya menjadi ringkasan, daftar pertanyaan, dan dasar visual untuk menyiapkan contoh serta penawaran.
 
-Mockup: https://claude.ai/artifact/JvsSFrMU8KeJ2VJT4paRz9 (privat, hanya pemilik akun)
+Mockup: https://claude.ai/artifact/JvsSFrMU8KeJ2VJT4paRz9
 
 ## Keputusan hasil interview
 
